@@ -5,7 +5,7 @@ inline: true
 related_posts: false
 ---
 
-My virtual NAACL24 presentation for `Rematch` is now live on [YouTube](https://www.youtube.com/watch?v=pQMfbLQhz4I)!
+My virtual NAACL24 presentation for _Rematch_ is now live on [YouTube](https://www.youtube.com/watch?v=pQMfbLQhz4I)!
 
 In this video, I delve into:
 🔍 The significance of graphical representations in language, or "local knowledge graphs."

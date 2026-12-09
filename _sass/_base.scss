@@ -215,6 +215,38 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+// On phones, keep the photo small and centered so the bio starts on the first screen.
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 45%;
+    margin: 0 auto 1rem;
+  }
+}
+
+// Contact icons under the name on the about page.
+.header-contact {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+
+  a {
+    margin-right: 0.75rem;
+
+    i::before {
+      color: var(--global-text-color);
+    }
+
+    &:hover {
+      text-decoration: none;
+
+      i::before {
+        color: var(--global-theme-color);
+      }
+    }
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;
@@ -705,11 +737,11 @@ footer.sticky-bottom {
         abbr {
           display: inline-block;
           background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          padding-left: 0.6rem;
+          padding-right: 0.6rem;
 
           a {
-            color: white;
+            color: var(--global-hover-text-color);
 
             &:hover {
               text-decoration: none;

@@ -6,10 +6,10 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Zoher
 middle_name:
 last_name: Kachwala
-email: #
+email: zoher.kachwala@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD candidate specializing in LLM post-training and evaluation. Building benchmarks, developing post-training methods, and deploying systems that bridge research with production. Designed REMATCH (NAACL'24) and Prefill-Guided Thinking (NeurIPS'25 Workshop) with measurable impact on evaluation and AI safety.
-keywords: large language models, LLMs, student researcher, collaborative research, foundational AI systems, breakthrough technologies, scalable machine learning, multimodal AI, VLMs, AI safety, scientific advancement, large-scale systems, Google research, distributed training, next-generation intelligent systems # add your own keywords or leave empty
+  AI Researcher working on LLM evaluation and steering. Built the PluRule (ACL 2026) and REMATCH (NAACL 2024) benchmarks and metrics, and Prefill-Guided Thinking (NeurIPS 2025 Workshop).
+keywords: Zoher Kachwala, large language models, LLM evaluation, benchmarks, content moderation, vision-language models, prefill-guided thinking, AI-generated image detection # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: face.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -43,7 +43,7 @@ rss_icon: false
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
 max_width: 800px
@@ -55,9 +55,9 @@ max_width: 800px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://zoher15.github.io/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -99,8 +99,7 @@ discord_id: # your discord id (18-digit unique numerical identifier)
 zotero_username: # your zotero username
 wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 
-contact_note: >
-  📧 Email: zoher․kachwala﹫gmail․com
+contact_note:
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -170,8 +169,8 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  scrollable: false # adds a vertical scroll bar if there are more than 3 news items
+  limit: 4 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
@@ -277,8 +276,8 @@ display_categories: ["blockquotes"] # these categories will be displayed on the 
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Kachwala]
+  first_name: [Zoher, Z.]
 
   style: apa
   locale: en
@@ -456,14 +455,7 @@ jekyll_get_json:
   - data: resume
     json: assets/json/resume.json # it can also be an url
 jsonresume:
-  - basics
   - work
   - education
   - publications
-  - volunteer
-  - awards
-  - certificates
   - skills
-  - languages
-  - interests
-  - references

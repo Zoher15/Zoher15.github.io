@@ -3,22 +3,9 @@
 <div class="row">
   {% if site.enable_publication_thumbnails %}
     <div class="col-sm-2 {% if entry.preview %}preview{% else %}abbr{% endif %}">
-      {% if entry.preview %}
-        {% if entry.preview contains '://' %}
-          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
-        {% else %}
-          {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
-          {%
-            include figure.liquid
-            loading="eager"
-            path=entry_path
-            sizes = "200px"
-            class="preview z-depth-1 rounded"
-            zoomable=false
-            alt=entry.preview
-          %}
-        {% endif %}
-      {% elsif entry.abbr %}
+      {% comment %} The venue badge is shown above the thumbnail when an entry has both. {% endcomment %}
+      {% if entry.abbr %}
+        {% if entry.preview %}<div class="abbr">{% endif %}
         {% if site.data.venues[entry.abbr] %}
           {% assign venue_style = null %}
           {% if site.data.venues[entry.abbr].color != blank %}
@@ -33,6 +20,23 @@
           >
         {% else %}
           <abbr class="badge">{{ entry.abbr }}</abbr>
+        {% endif %}
+        {% if entry.preview %}</div>{% endif %}
+      {% endif %}
+      {% if entry.preview %}
+        {% if entry.preview contains '://' %}
+          <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+        {% else %}
+          {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
+          {%
+            include figure.liquid
+            loading="eager"
+            path=entry_path
+            sizes = "200px"
+            class="preview z-depth-1 rounded"
+            zoomable=false
+            alt=entry.preview
+          %}
         {% endif %}
       {% endif %}
     </div>

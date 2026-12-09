@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper `REMATCH: Robust and Efficient Knowledge Graph Matching` was accepted to [NAACL24](https://aclanthology.org/2024.findings-naacl.64/)!
+Our paper _REMATCH: Robust and Efficient Knowledge Graph Matching_ was accepted to [NAACL24](https://aclanthology.org/2024.findings-naacl.64/)!

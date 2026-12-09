@@ -1,6 +1,14 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"ACL":
+  url: https://2026.aclweb.org/
 
-"PhysRev":
-  url: https://journals.aps.org/
+"NAACL":
+  url: https://2024.naacl.org/
+
+"NeurIPS WS":
+  url: https://neurips.cc/
+
+"ICWSM":
+  url: https://www.icwsm.org/2023/
+
+"XRDS":
+  url: https://xrds.acm.org/

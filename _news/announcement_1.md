@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our column `The Inexplicable Efficacy of Language Models` is now live in [XRDS: Crossroads, The ACM Magazine for Students](https://dl.acm.org/doi/10.1145/3589654)!
+Our column _The Inexplicable Efficacy of Language Models_ is now live in [XRDS: Crossroads, The ACM Magazine for Students](https://dl.acm.org/doi/10.1145/3589654)!
