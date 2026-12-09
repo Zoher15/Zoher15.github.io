@@ -3,26 +3,28 @@
   contents:
     - name: Full Name
       value: Zoher Kachwala
+    - name: Title
+      value: AI Researcher
     - name: Email
       value: zoher.kachwala@gmail.com
     - name: Website
       value: zoher15.github.io
     - name: Location
-      value: Indiana University, Bloomington, USA
+      value: Pittsburgh, PA
 
 - title: Education
   type: time_table
   contents:
     - title: PhD in Computer Science
       institution: Indiana University
-      year: Expected December 2026
+      year: August 2026
       description:
         - "GPA: 3.8/4.0"
         - "Advisor: Filippo Menczer"
-        - "Dissertation: Evaluating, Guiding, and Modeling AI for Pluralistic Online Communities"
+        - "Dissertation: Measuring and Steering AI for Social Media Moderation"
     - title: MS in Data Science
       institution: Indiana University
-      year: Expected December 2026
+      year: August 2026
     - title: MS in Computer Science
       institution: Indiana University
       year: May 2019
@@ -33,12 +35,27 @@
 - title: Experience
   type: time_table
   contents:
+    - title: AI Researcher
+      institution: Distyl AI, Remote
+      year: Aug 2026 - Present
+    - title: Research Data Scientist
+      institution: Kinsey Institute
+      year: Aug 2018 - May 2019
+      description:
+        - Designed and deployed an end-to-end audio analysis pipeline for vocal prosody, processing infant-mother interaction recordings to support neurophysiology research.
+        - Scaled feature extraction across HPC Linux clusters.
     - title: Technology Consultant Intern
       institution: PwC, Technology Consulting
-      year: Summer 2018
+      year: Jun 2018 - Aug 2018
       description:
-        - Managed project estimates for phase 2 of a large P&C insurance engagement.
-        - Created and prepared estimate slide decks and sheets for the client CEO.
+        - Embedded in an Agile PMO alongside BA, QA, and Dev teams to deliver Release 1.
+        - Scoped Release 2 through client-facing technical requirement workshops.
+    - title: Software Tester
+      institution: University Information Technology Services
+      year: Jan 2018 - May 2018
+      description:
+        - Designed functional, regression, accessibility, and penetration tests for student-facing web applications (Meal Plan Enrollment, FlexPay).
+        - Built rigor in systematic evaluation and edge-case coverage within an Agile team.
     - title: Teaching Assistant
       institution: Indiana University
       year: 2019 - 2024
@@ -54,6 +71,7 @@
     - year: 2024
       items:
         - "NSF Jetstream2 Compute Allocation ($160,550) - DisCloze"
+        - "ACCESS Jetstream2 Compute Allocation (CIS240194) - Prefill-Guided Thinking"
     - year: 2023
       items:
         - "NSF Jetstream2 Compute Allocation ($160,550) - REMATCH"
@@ -63,7 +81,8 @@
 - title: Service
   type: list
   contents:
-    - "Reviewer: PeerJ Computer Science"
+    - "Reviewer: NeurIPS (2026)"
+    - "Reviewer: PeerJ Computer Science (2024, 2025)"
     - "Author: ACM XRDS Magazine - The Inexplicable Efficacy of Language Models (2023)"
 
 - title: Academic Interests

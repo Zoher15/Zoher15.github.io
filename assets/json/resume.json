@@ -1,9 +1,9 @@
 {
   "basics": {
     "name": "Zoher Kachwala",
-    "label": "PhD Candidate in LLM Post-Training & Evaluation",
+    "label": "AI Researcher",
     "url": "https://zoher15.github.io/",
-    "summary": "PhD candidate specializing in LLM post-training and evaluation. Designed REMATCH (NAACL 2024), a novel AMR graph evaluation metric achieving 5x speedup while ranking first in semantic similarity. Developed Prefill-Guided Thinking (NeurIPS 2025 Workshop), achieving 24% F1 improvement for zero-shot AI image detection. Built PLURULE (ACL 2026), a multimodal benchmark spanning 2,419 Reddit communities in 10 languages.",
+    "summary": "AI researcher specializing in LLM post-training and evaluation. Designed REMATCH (NAACL 2024), a novel AMR graph evaluation metric achieving 5x speedup while ranking first in semantic similarity. Developed Prefill-Guided Thinking (NeurIPS 2025 Workshop), achieving 24% F1 improvement for zero-shot AI image detection. Built PluRule (ACL 2026), a multimodal benchmark spanning 1,989 Reddit communities in 9 languages.",
     "profiles": [
       {
         "network": "LinkedIn",
@@ -28,7 +28,7 @@
       "location": "USA",
       "area": "Computer Science",
       "studyType": "Doctor of Philosophy",
-      "endDate": "2026-12-01",
+      "endDate": "2026-08-01",
       "score": "3.8/4.0"
     },
     {
@@ -36,7 +36,7 @@
       "location": "USA",
       "area": "Data Science",
       "studyType": "Master of Science",
-      "endDate": "2026-12-01"
+      "endDate": "2026-08-01"
     },
     {
       "institution": "Indiana University",
@@ -55,11 +55,11 @@
   ],
   "publications": [
     {
-      "name": "PLURULE: A Challenging Benchmark for Detecting Rule Violations on Pluralistic Social Media",
+      "name": "PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media",
       "publisher": "ACL 2026",
       "releaseDate": "2026-01-01",
       "url": "https://github.com/Zoher15/PluRule",
-      "abstract": "Multimodal, multilingual benchmark for detecting 17,313 rule violations across 2,419 Reddit communities spanning 3,692 pluralistic rules in 10 languages. State-of-the-art vision-language models struggle significantly on this benchmark."
+      "abstract": "Multimodal, multilingual benchmark for detecting 13,371 rule violations across 1,989 Reddit communities spanning 2,885 rules in 9 languages. State-of-the-art vision-language models struggle significantly on this benchmark."
     },
     {
       "name": "Prefilled Responses Enhance Zero-Shot Detection of AI-Generated Images",
@@ -71,7 +71,7 @@
     {
       "name": "Distilling Cloze Reasoning Improves Detecting Violations on Pluralistic Social Media",
       "publisher": "In Preparation",
-      "releaseDate": "2025-01-01",
+      "releaseDate": "2026-01-01",
       "status": "In Preparation",
       "abstract": "Distillation method that teaches student models to leverage full context through high-quality reasoning traces, enabling generalization from a subset of communities to 100+ unseen Reddit communities with distinct rule sets."
     },
@@ -108,15 +108,40 @@
       "name": "Optimizing Prefills vs Prompts",
       "description": "Using GEPA (Genetic-Pareto optimizer) to compare prefill vs system prompt optimization, testing whether optimizing prefills improves task accuracy with fewer optimization steps.",
       "startDate": "2024-01-01"
+    },
+    {
+      "name": "Multi-GPU Inference Orchestrator",
+      "description": "GPU job scheduler for multi-GPU inference and training workloads, with fractional GPU allocation, priority-based job queuing, fault-tolerant state persistence, and GPU utilization monitoring.",
+      "url": "https://github.com/Zoher15/gpu_scheduler"
     }
   ],
   "work": [
+    {
+      "name": "Distyl AI",
+      "position": "AI Researcher",
+      "location": "Remote",
+      "startDate": "2026-08-01"
+    },
+    {
+      "name": "Kinsey Institute",
+      "position": "Research Data Scientist",
+      "startDate": "2018-08-01",
+      "endDate": "2019-05-01",
+      "summary": "Designed and deployed an end-to-end audio analysis pipeline for vocal prosody, processing infant-mother interaction recordings to support neurophysiology research. Scaled feature extraction across HPC Linux clusters."
+    },
     {
       "name": "PwC",
       "position": "Technology Consultant Intern",
       "startDate": "2018-06-01",
       "endDate": "2018-08-31",
-      "summary": "Managed project estimates for phase 2 of a large P&C insurance engagement. Created and prepared estimate slide decks and sheets for the client CEO."
+      "summary": "Embedded in an Agile PMO alongside BA, QA, and Dev teams to deliver Release 1. Scoped Release 2 through client-facing technical requirement workshops."
+    },
+    {
+      "name": "University Information Technology Services",
+      "position": "Software Tester",
+      "startDate": "2018-01-01",
+      "endDate": "2018-05-01",
+      "summary": "Designed functional, regression, accessibility, and penetration tests for student-facing web applications (Meal Plan Enrollment, FlexPay). Built rigor in systematic evaluation and edge-case coverage within an Agile team."
     },
     {
       "name": "Introduction to Network Science",
@@ -153,7 +178,11 @@
         "Chain-of-Thought Reasoning",
         "Multimodal AI",
         "RLHF",
-        "Model Interpretability"
+        "Model Interpretability",
+        "Fine-Tuning",
+        "Prefill-Guided Methods",
+        "Zero-Shot Approaches",
+        "Semantic Similarity Metrics"
       ]
     },
     {
@@ -162,7 +191,7 @@
     },
     {
       "name": "ML Tools",
-      "keywords": ["PyTorch", "Hugging Face Transformers", "vLLM", "DeepSpeed", "Weights & Biases (W&B)", "Weave", "TensorFlow"]
+      "keywords": ["PyTorch", "Hugging Face Transformers", "vLLM", "DeepSpeed", "Weights & Biases (W&B)", "Weave", "TensorFlow", "XGBoost"]
     },
     {
       "name": "Infrastructure",
@@ -170,7 +199,7 @@
     },
     {
       "name": "Data/Eval",
-      "keywords": ["Ray", "Benchmark Development", "Statistical Analysis", "Data Pipeline Design", "A/B Testing", "Pandas", "NumPy"]
+      "keywords": ["Ray", "Apache Spark", "Apache Beam", "Bi-encoder Retrieval", "ElasticSearch", "Benchmark Development", "Statistical Analysis", "Data Pipeline Design", "A/B Testing", "Pandas", "NumPy"]
     }
   ],
   "languages": [],
