@@ -67,11 +67,22 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Install ImageMagick 🖼️
+        # jekyll-imagemagick shells out to `convert` to make the responsive .webp images.
+        # Newer runner images do not ship ImageMagick, and ImageMagick 7 may only provide `magick`.
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          command -v convert || sudo ln -s "$(command -v magick)" /usr/local/bin/convert
+          convert -version
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade jupyter --timeout 300 --retries 5
           export JEKYLL_ENV=production
           bundle exec jekyll build --lsi
+      - name: Check responsive images were generated 🔎
+        # Fail before deploying if the .webp variants are missing, so a broken build never goes live.
+        run: test -f _site/assets/img/prof_pic-480.webp
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
