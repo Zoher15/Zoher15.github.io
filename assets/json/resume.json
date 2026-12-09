@@ -199,7 +199,19 @@
     },
     {
       "name": "Data/Eval",
-      "keywords": ["Ray", "Apache Spark", "Apache Beam", "Bi-encoder Retrieval", "ElasticSearch", "Benchmark Development", "Statistical Analysis", "Data Pipeline Design", "A/B Testing", "Pandas", "NumPy"]
+      "keywords": [
+        "Ray",
+        "Apache Spark",
+        "Apache Beam",
+        "Bi-encoder Retrieval",
+        "ElasticSearch",
+        "Benchmark Development",
+        "Statistical Analysis",
+        "Data Pipeline Design",
+        "A/B Testing",
+        "Pandas",
+        "NumPy"
+      ]
     }
   ],
   "languages": [],
